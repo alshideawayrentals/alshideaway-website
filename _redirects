@@ -112,3 +112,6 @@ http://www.alshideaway.com/* https://www.staytexashillcountry.com/:splat 301!
 /my-postafe6d880 /blog.html 301
 /my-post61b9a1dc /blog.html 301
 /my-post8a998e98 /blog.html 301
+
+# Old duplicate of the blog page
+/blog_10.html /blog.html 301!
