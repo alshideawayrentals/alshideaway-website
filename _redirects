@@ -74,6 +74,9 @@ http://www.alshideaway.com/* https://www.staytexashillcountry.com/:splat 301!
 /store /memaws-country-store.html 301!
 /menu /memaws-country-store.html 301!
 /cafe /memaws-country-store.html 301!
+/shop /shop.html 301!
+/beard-care /shop.html 301!
+/soap /shop.html 301!
 
 # Duplicate post -> current version
 /national-day-of-the-american-cowboy-bandera.html /national-day-of-the-cowboy-bandera-2026.html 301!

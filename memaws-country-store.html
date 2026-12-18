@@ -1,4 +1,4 @@
-··<!DOCTYPE html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
 <!-- Google Tag Manager -->
@@ -329,6 +329,8 @@ footer { background: #2d2d2d; color: rgba(255,255,255,0.68); padding: 56px 24px 
     }
   </style>
 <style id="nav-fit">
+/* Wide screens: give the menu room so the last link never runs into the button */
+@media (min-width: 1280px) { nav .nav-inner { max-width: 1260px; } .nav-links { gap: 14px; } .nav-cta { margin-left: 10px; } }
 /* Collapse the menu to the hamburger until there's room for every link */
 @media (max-width: 1279px) {
   .nav-links { display: none; position: absolute; top: 64px; left: 0; right: 0; background: var(--green-dark, #2c5230); flex-direction: column; gap: 0; padding: 8px 0; }
@@ -363,7 +365,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <li><a href="events.html">Events & Venue</a></li>
       <li><a href="hill-country-guide.html">Area Guide</a></li>
       <li><a href="scenic-drives.html">Scenic Drives</a></li>
-      <li><a href="touring-rallies.html">Touring & Rallies</a></li><li><a href="memaws-country-store.html" class="active">Store &amp; Cafe</a></li><li><a href="about.html">Our Story</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">FAQ</a></li>
+      <li><a href="touring-rallies.html">Touring & Rallies</a></li><li><a href="memaws-country-store.html" class="active">Store &amp; Cafe</a></li><li><a href="shop.html">Shop</a></li><li><a href="about.html">Our Story</a></li><li><a href="blog.html">Blog</a></li><li><a href="faq.html">FAQ</a></li>
       <li><a href="contact.html">Contact</a></li>
     </ul>
     <a class="nav-cta" href="https://resnexus.com/resnexus/reservations/book/20FD7925-1339-4A47-AF14-BD5E84999794/?NewSearch=1&amp;roomClass=2" target="_blank">Check Availability</a>
@@ -537,6 +539,19 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 </section>
 
+<section class="section section-alt" id="shop-promo">
+  <div class="container">
+    <div class="two-col">
+      <img src="/images/shop/shop-hero.webp" width="900" height="600" loading="lazy" alt="Al&#39;s Beard Care balm, beard oil, shaving brush and Dark Sky Lavender Swirl soap" />
+      <div>
+        <h2>Beard Care &amp; Hill Country Soap</h2>
+        <p style="margin-bottom:22px">Al&#39;s Beard Care kits, duos and grooming tools, plus all-natural Hill Country soap, here at the counter or shipped anywhere for a flat $7.99. Gift sets from $13.99 and stocking stuffers under $10.</p>
+        <a class="btn btn-primary" href="/shop.html">Shop Online</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="sponsor-a-plot">
   <div class="container" style="max-width:760px;text-align:center">
     <div class="section-label">Certified Wildlife Habitat</div>
@@ -578,7 +593,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <div class="footer-col">
       <p class="footer-col-heading">Explore</p>
       <ul>
-        <li><a href="about.html">Our Story</a></li><li><a href="memaws-country-store.html">MeMaw's Store &amp; Cafe Menu</a></li><li><a href="blog.html">Blog</a></li><li><a href="touring-rallies.html">Touring & Rallies</a></li><li><a href="hill-country-guide.html">Texas Hill Country Guide</a></li>
+        <li><a href="about.html">Our Story</a></li><li><a href="memaws-country-store.html">MeMaw's Store &amp; Cafe Menu</a></li><li><a href="shop.html">Beard Care &amp; Soap Shop</a></li><li><a href="blog.html">Blog</a></li><li><a href="touring-rallies.html">Touring & Rallies</a></li><li><a href="hill-country-guide.html">Texas Hill Country Guide</a></li>
         <li><a href="scenic-drives.html">Scenic Drives</a></li>
         <li><a href="events.html">Weddings & Celebrations</a></li>
         <li><a href="contact.html">Contact Us</a></li>
