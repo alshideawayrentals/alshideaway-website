@@ -8,6 +8,12 @@ https://www.alshideaway.com/* https://www.staytexashillcountry.com/:splat 301!
 http://alshideaway.com/* https://www.staytexashillcountry.com/:splat 301!
 http://www.alshideaway.com/* https://www.staytexashillcountry.com/:splat 301!
 
+# Old beard care domain -> shop page (every old address goes to the shop)
+https://alsbeardcare.com/* https://www.staytexashillcountry.com/shop.html 301!
+https://www.alsbeardcare.com/* https://www.staytexashillcountry.com/shop.html 301!
+http://alsbeardcare.com/* https://www.staytexashillcountry.com/shop.html 301!
+http://www.alsbeardcare.com/* https://www.staytexashillcountry.com/shop.html 301!
+
 /cabins /cabins.html 301!
 
 # One address per page: send the no-".html" version of every page to the .html version
