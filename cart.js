@@ -33,6 +33,13 @@
       setTimeout(function () { b.textContent = 'Add to Cart'; }, 1500);
       (window.dataLayer = window.dataLayer || []).push({ event: 'shop_add_to_cart', item_name: a.dataset.item, value: parseFloat(a.dataset.price), currency: 'USD' });
     });
+    /* Buy Now: keep what is already in the cart, make sure this item is in it, then go to checkout. */
+    a.addEventListener('click', function (e) {
+      if (e.ctrlKey || e.metaKey || e.shiftKey) return;
+      var c = read();
+      if (!c.some(function (x) { return x.i === id; })) c.push({ i: id, q: 1, s: [] });
+      if (write(c)) { e.preventDefault(); location.href = 'checkout.html'; }
+    });
     a.insertAdjacentElement('afterend', b);
   });
   show(); window.addEventListener('pageshow', show);
