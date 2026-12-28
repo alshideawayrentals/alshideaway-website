@@ -261,6 +261,7 @@ footer { background: #2d2d2d; color: rgba(255,255,255,0.68); padding: 56px 24px 
 .ck-add{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:14px}.ck-add div{background:#fff;border-radius:10px;box-shadow:0 2px 10px #0002;overflow:hidden;display:flex;flex-direction:column}.ck-add img{width:100%;aspect-ratio:1;object-fit:cover}.ck-add p{padding:10px 10px 4px;font-size:.93rem;line-height:1.35;flex:1}.ck-add button{margin:6px 10px 12px;min-height:44px;border:2px solid var(--green-dark);background:#fff;color:var(--green-dark);font-weight:700;border-radius:8px;cursor:pointer;font-size:.95rem}
 @media(min-width:860px){.ck{grid-template-columns:1.5fr 1fr}.ck-more{grid-column:1/-1}.ck-sum{position:sticky;top:90px}}
 </style>
+<style>.ck-how{border:0;padding:0;margin:0 0 12px}.ck-how legend{font-weight:700;padding:0;margin-bottom:6px}.ck-how label{display:flex;gap:10px;align-items:flex-start;padding:11px 12px;margin-bottom:8px;border:1px solid #cfc6b6;border-radius:8px;background:#fff;cursor:pointer}.ck-how input{margin-top:4px;flex:none;width:auto}.ck-how label:has(input:checked){border-color:#2c5230;box-shadow:0 0 0 1px #2c5230}</style>
 </head>
 <body>
 <!-- Google Tag Manager (noscript) -->
@@ -292,12 +293,14 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <section class="section"><div class="container"><div class="ck">
 <div><h1>Your Order</h1><div id="ck-msg"></div><div id="ck-lines"></div></div>
 <div class="ck-sum"><h2>Order Total</h2>
-<label for="ck-st"><b>Where are we shipping it?</b></label><select id="ck-st" style="margin:6px 0 10px"></select>
+<fieldset class="ck-how"><legend>How do you want it?</legend><label><input type="radio" name="ck-how" value="ship" checked> <span><b>Ship it to me</b></span></label><label><input type="radio" name="ck-how" value="pickup"> <span><b>Free pickup</b> at MeMaw's Country Store in Pipe Creek</span></label></fieldset>
+<p class="ck-small" id="ck-pick" hidden>299 Willow Springs Dr, Pipe Creek, TX 78063. After you pay, <a href="sms:8302713331">text 830-271-3331</a> to set a pickup time.</p>
+<div id="ck-shipto"><label for="ck-st"><b>Where are we shipping it?</b></label><select id="ck-st" style="margin:6px 0 10px"></select></div>
 <div class="ck-row"><span>Items</span><span id="ck-sub"></span></div><div class="ck-row"><span>Shipping</span><span id="ck-ship"></span></div><div class="ck-row"><span id="ck-taxl">Sales tax</span><span id="ck-tax"></span></div><div class="ck-row ck-tot"><span>Total</span><span id="ck-tot" aria-live="polite"></span></div>
 <a class="ck-pay" id="ck-pay" href="#ck-st" role="button">Pay Securely with PayPal</a><div class="ck-err" id="ck-err" role="alert"></div>
 <p class="ck-small">Pay with PayPal, Venmo or any card. You don't need a PayPal account. Every shipped order gets a free 1 oz soap.</p>
 <p class="ck-small">Ships within 1 to 2 business days, except holidays. <a href="shop.html#returns">Return policy</a></p>
-<p class="ck-small">Near Pipe Creek? Skip shipping and <a href="sms:8302713331">text 830-271-3331</a> to pick up at MeMaw's.</p></div>
+</div>
 <div class="ck-more"><h2>Add Something Else</h2><div class="ck-add" id="ck-add"></div><p style="margin-top:20px"><a class="btn btn-outline" href="shop.html">See the Whole Shop</a></p></div>
 </div></div></section>
 <script>
@@ -316,13 +319,14 @@ else{try{(JSON.parse(localStorage.getItem(KEY))||[]).forEach(function(l){if(own(
 if(q.get('coupon'))msg.push("That discount code isn't active in the shop, so regular prices are shown.");
 if(q.toString()&&history.replaceState&&!window.CK_PREVIEW)history.replaceState(null,'',location.pathname);
 $('ck-st').innerHTML='<option value="">Choose a state</option>'+ST.map(function(s){return '<option>'+s+'</option>'}).join('');
-function sums(){var sub=0,free=false;cart.forEach(function(l){sub+=P[l.i].p*l.q;if(P[l.i].free)free=true});var ship=!cart.length||free?0:SHIP,st=$('ck-st').value,tax=st==='TX'?Math.round((sub+ship)*TAX):0;return{sub:sub,ship:ship,tax:tax,st:st,tot:sub+ship+tax}}
-function url(t){var u=new URLSearchParams({cmd:'_cart',upload:'1',business:ID,currency_code:'USD',lc:'US',no_shipping:'2',no_note:'0','return':'https://www.staytexashillcountry.com/shop-thank-you.html',cancel_return:'https://www.staytexashillcountry.com/checkout.html',tax_cart:(t.tax/100).toFixed(2)});
+function pick(){var e=document.querySelector('input[name=ck-how]:checked');return !!e&&e.value==='pickup'}
+function sums(){var sub=0,free=false;cart.forEach(function(l){sub+=P[l.i].p*l.q;if(P[l.i].free)free=true});var pu=pick(),ship=!cart.length||free||pu?0:SHIP,st=pu?'TX':$('ck-st').value,tax=st==='TX'?Math.round((sub+ship)*TAX):0;return{sub:sub,ship:ship,tax:tax,st:st,tot:sub+ship+tax}}
+function url(t){var u=new URLSearchParams({cmd:'_cart',upload:'1',business:ID,currency_code:'USD',lc:'US',no_shipping:pick()?'1':'2',no_note:'0','return':'https://www.staytexashillcountry.com/shop-thank-you.html',cancel_return:'https://www.staytexashillcountry.com/checkout.html',tax_cart:(t.tax/100).toFixed(2)});
 if(origin)u.set('custom',origin);
-cart.forEach(function(l,k){k++;var p=P[l.i];u.set('item_name_'+k,p.n);u.set('item_number_'+k,l.i);u.set('amount_'+k,(p.p/100).toFixed(2));u.set('quantity_'+k,l.q);u.set('shipping_'+k,k===1?(t.ship/100).toFixed(2):'0.00');u.set('shipping2_'+k,'0.00');
+cart.forEach(function(l,k){k++;var p=P[l.i];u.set('item_name_'+k,(pick()?'PICKUP: ':'')+p.n);u.set('item_number_'+k,l.i);u.set('amount_'+k,(p.p/100).toFixed(2));u.set('quantity_'+k,l.q);u.set('shipping_'+k,k===1?(t.ship/100).toFixed(2):'0.00');u.set('shipping2_'+k,'0.00');
 if(p.s){var a=[];for(var n=0;n<p.s;n++)a.push(l.s[n]||'Surprise me');u.set('on0_'+k,p.s>1?'Soap scents':'Soap scent');u.set('os0_'+k,a.join(', '))}});
 return 'https://www.paypal.com/cgi-bin/webscr?'+u.toString()}
-function totals(){var t=sums();$('ck-sub').textContent=m(t.sub);$('ck-ship').textContent=cart.length?(t.ship?m(t.ship):'Free'):m(0);$('ck-taxl').textContent=t.st==='TX'?'Texas sales tax (8.25%)':'Sales tax';$('ck-tax').textContent=t.st?m(t.tax):'Choose a state';$('ck-tot').textContent=m(t.tot);
+function totals(){var t=sums(),pu=pick();$('ck-pick').hidden=!pu;$('ck-shipto').hidden=pu;$('ck-sub').textContent=m(t.sub);$('ck-ship').textContent=pu?'Free pickup':cart.length?(t.ship?m(t.ship):'Free'):m(0);$('ck-taxl').textContent=t.st==='TX'?'Texas sales tax (8.25%)':'Sales tax';$('ck-tax').textContent=t.st?m(t.tax):'Choose a state';$('ck-tot').textContent=m(t.tot);
 var a=$('ck-pay');if(cart.length&&t.st){a.href=url(t);if(window.CK_PREVIEW)a.target='_blank'}else{a.href='#ck-st';a.removeAttribute('target')}}
 function draw(){save();$('ck-msg').innerHTML=msg.filter(function(x,i){return msg.indexOf(x)===i}).map(function(x){return '<p class="ck-msg">'+x+'</p>'}).join('');
 $('ck-lines').innerHTML=cart.length?cart.map(function(l,k){var p=P[l.i],s='';if(p.s){s='<div class="ck-sc"><span>'+(p.s>1?'Pick your 3 scents':'Pick your soap scent')+(l.q>1?' (same for each set; want them different? Add a note at PayPal)':'')+'</span>';for(var n=0;n<p.s;n++)s+='<select data-k="'+k+'" data-n="'+n+'" aria-label="Soap scent '+(n+1)+'"><option value="">Surprise me</option>'+SC.map(function(c){return '<option'+(l.s[n]===c?' selected':'')+'>'+esc(c)+'</option>'}).join('')+'</select>';s+='</div>'}
@@ -330,7 +334,7 @@ return '<div class="ck-line"><img src="'+p.img+'" alt=""><b>'+esc(p.n)+'</b><spa
 $('ck-add').innerHTML=['beard-oil','beard-balm','beard-growth-serum','beard-wash','hill-country-sage-soap','dark-sky-lavender-swirl-soap','soap-sampler','complete-beard-kit'].filter(function(i){return !cart.some(function(l){return l.i===i})}).map(function(i){return '<div><img src="'+P[i].img+'" alt="" loading="lazy"><p><b>'+esc(P[i].n)+'</b><br>'+m(P[i].p)+'</p><button data-add="'+i+'" aria-label="Add '+esc(P[i].n)+'">Add</button></div>'}).join('');totals()}
 document.addEventListener('click',function(e){var b=e.target.closest('button[data-a],button[data-add]');if(b){if(b.dataset.add)add(b.dataset.add,1);else{var k=+b.dataset.k,a=+b.dataset.a;if(!a||cart[k].q+a<1)cart.splice(k,1);else cart[k].q=Math.min(20,cart[k].q+a)}msg=[];draw();return}
 if(e.target.closest('#ck-pay')){var t=sums(),r=!cart.length?'Add something to your cart first.':!t.st?'Choose the state we are shipping to.':'';$('ck-err').textContent=r;if(r){e.preventDefault();if(cart.length)$('ck-st').focus();return}if(!window.CK_PREVIEW)try{localStorage.setItem('alsPaid','1')}catch(x){}(window.dataLayer=window.dataLayer||[]).push({event:'shop_checkout_click',value:t.tot/100,currency:'USD'})}});
-document.addEventListener('change',function(e){var s=e.target;if(s.id==='ck-st'){$('ck-err').textContent='';totals()}else if(s.dataset&&s.dataset.n){cart[+s.dataset.k].s[+s.dataset.n]=s.value;save();totals()}});
+document.addEventListener('change',function(e){var s=e.target;if(s.id==='ck-st'||s.name==='ck-how'){$('ck-err').textContent='';totals()}else if(s.dataset&&s.dataset.n){cart[+s.dataset.k].s[+s.dataset.n]=s.value;save();totals()}});
 draw()})();
 </script>
 </main>
