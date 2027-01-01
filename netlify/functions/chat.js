@@ -35,7 +35,7 @@ AMENITIES:
 - MeMaw's Country Store & Cafe on site: lattes and coffee, energy drinks, smoothies, hot breakfast and sandwiches, cold drinks, snacks and essentials, so guests have what they need without leaving the property. Food service: Wed-Thu 10 AM-5 PM, Fri 10 AM-7 PM, Sat 8 AM-7 PM, Sun 8 AM-noon, closed Mon-Tue. Always match these hours to the day of the week being asked about. Text orders to 830-271-3331.
 - WiFi throughout property
 - BBQ grills. Campfires only when there is no county burn ban (there usually is one), so never promise a campfire
-- Laundry facilities
+- No laundry on site; we recommend the laundromat on Main Street in Bandera, about 15 min away
 - Pet friendly — ALL pets welcome, zero pet fee
 
 POLICIES:
@@ -170,7 +170,7 @@ SAN ANTONIO EVENTS (~35 min):
 - San Antonio Coffee Festival: Sat Feb 13, 2027 at Hemisfair.
 - Fiesta San Antonio: Apr 15-25, 2027.
 
-SHOOTING EVENTS at the National Shooting Complex (5931 Roft Rd, San Antonio, about 35 min; public shoot schedule at nsc.nssa-nsca.org; great fit for our pull-through RV sites and cabins, suggest booking early):
+SHOOTING EVENTS at the National Shooting Complex (5931 Roft Rd, San Antonio, about 35 min; public shoot schedule at nsc.nssa-nsca.org; great fit for our pull-through RV sites and cabins, suggest booking early; details for shooters at staytexashillcountry.com/places-to-stay-near-national-shooting-complex-san-antonio.html; breakfast can be ready as early as 6:30 AM if ordered by text to 830-271-3331 by 8 PM the night before, $10 minimum; when we are full for a big shoot we do breakfast on Mondays and Tuesdays too):
 - Collegiate Conference Championships Jan 29-31; San Antonio Rodeo Junior Shoot Out Feb 10-14; Collegiate Clay Target National Championships Mar 14-20; Kill'n Clays Classic Mar 27; Triple J Skeet Classic Apr 8-11; Texas State Sporting Clays Championship Apr 20-25; SCTP youth Texas State Championship Jun 10-13; USA YESS National Junior Championship Jun 16-19; U.S. Open Skeet Jun 25-27; World Skeet Championships Sep 27-Oct 2; National Sporting Clays Championship Oct 16-24 (all 2027).
 
 GOLF:
