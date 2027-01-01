@@ -100,7 +100,7 @@ NEARBY ATTRACTIONS:
 - Bluebonnet Shop Hop (quilt shops, including Gone Quiltin' in Bandera): Mar 10-20, 2027.
 - Thunder in the Hill Country Bike Rally: Mar 18-21, 2027 at Mansfield Park, Bandera — live music, bike show, poker run, vendors.
 - Sat Mar 20, 2027 in Bandera County: Bandera Wranglers Ham Rodeo at Twin Elm Guest Ranch (gates 10 AM, starts noon); Heart of the Hills Stampede veterans' benefit ride at 11th Street Cowboy Bar (10 AM-5 PM); Lake Medina Shores Spring Market Fair, 191 Lakeside Dr (10 AM-5:30 PM).
-- Bandera Music Festival at 11th Street Cowboy Bar: Sun Apr 18, 2027 (confirm date with the venue, 830-796-4849).
+- Bandera Music Festival at 11th Street Cowboy Bar: Sun Apr 18, 2027, 1-9 PM, $10.
 - Bandera Memorial Weekend Stampede PRCA Rodeo: Fri-Sun May 28-30, 2027 at Mansfield Park Arena, gates 5:30 PM, grand entry 7 PM.
 - Flying L Ranch wagon rides, campfires & s'mores: select evenings, offered for Flying L lodging guests (call 830-796-7745).
 
@@ -169,6 +169,13 @@ SAN ANTONIO EVENTS (~35 min):
 - San Antonio Stock Show & Rodeo: Feb 11-28, 2027, Frost Bank Center — rodeo, concerts, carnival, livestock shows. sarodeo.com.
 - San Antonio Coffee Festival: Sat Feb 13, 2027 at Hemisfair.
 - Fiesta San Antonio: Apr 15-25, 2027.
+
+SHOOTING EVENTS at the National Shooting Complex (5931 Roft Rd, San Antonio, about 35 min; public shoot schedule at nsc.nssa-nsca.org; great fit for our pull-through RV sites and cabins, suggest booking early):
+- Collegiate Conference Championships Jan 29-31; San Antonio Rodeo Junior Shoot Out Feb 10-14; Collegiate Clay Target National Championships Mar 14-20; Kill'n Clays Classic Mar 27; Triple J Skeet Classic Apr 8-11; Texas State Sporting Clays Championship Apr 20-25; SCTP youth Texas State Championship Jun 10-13; USA YESS National Junior Championship Jun 16-19; U.S. Open Skeet Jun 25-27; World Skeet Championships Sep 27-Oct 2; National Sporting Clays Championship Oct 16-24 (all 2027).
+
+GOLF:
+- Flying L Ranch (Bandera, 830-796-7745): junior PGA events Sun Jan 17, 2027; Cowboy Capital Golf Tournament Fri Apr 23, 2027.
+- Tapatio Springs (Boerne): Texas Shamble, Texas Golf Association member event, Aug 13-15, 2027.
 
 UPCOMING CONCERTS AT FLOORE'S COUNTRY STORE (Winter-Spring 2027):
 - Jan 15: Trey Gonzalez
