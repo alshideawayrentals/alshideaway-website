@@ -30,7 +30,7 @@ RV & CAMPING:
 
 AMENITIES:
 - Swimming pool
-- On-site general store
+- On-site general store: food, coffee, energy drinks, cold drinks and other essentials, so guests can stock up without leaving the property
 - WiFi throughout property
 - BBQ grills and fire pits
 - Laundry facilities
@@ -56,6 +56,9 @@ SCENIC DRIVES:
 - Scenic Loop Road near San Antonio — 45 min
 
 NEARBY ATTRACTIONS:
+- Albert & Bessie Kronkosky State Natural Area (7754 State Hwy 46, Pipe Creek) — only 6 min away and NOW OPEN (opened Dec 1, 2026). Texas's newest state natural area: about 3,800 acres, 26 miles of hiking and biking trails, nature center. Open daily 7 AM-10 PM, $6 ages 13 and up, free 12 and under. It often fills up, so reserve day passes ahead at tpwd.texas.gov or 512-389-8900. Dogs are allowed on front-country trails only, not the backcountry. Al's Hideaway is a great home base just down the road: cabins, full-hookup RV sites and a general store for food, coffee, energy drinks and cold drinks before or after a hike.
+- Cave Without a Name (Boerne) — guided cave tours 10 AM-5 PM, last tour 4 PM (9 AM-6 PM in summer). 830-537-4212, cavewithoutaname.com
+- Cascade Caverns (Boerne) — cave tours daily on the hour, 10 AM-4 PM. 830-755-8080, cascadecaverns.com
 - Bandera rodeos, western saloons, cowboy culture — 20 min
 - Guadalupe River tubing (Gruene/New Braunfels) — 1 hour
 - Fredericksburg wine tasting — 1 hour
@@ -65,62 +68,88 @@ NEARBY ATTRACTIONS:
 - Medina Lake swimming & fishing — 15 min
 
 === UPCOMING LOCAL EVENTS (update regularly) ===
-- Bandera Rodeo: FRIDAY nights each summer — Ridin On Faith Summer Rodeo Series at Mansfield Park Arena, typically late May through July. The 2026 season has wrapped for the year and returns next summer. Real cowboys, authentic Texas rodeo, 20 min from us. banderacowboycapital.com for details.
-- Lost Maples Fall Color: Peak late October through mid-November. Reserve state park day passes well in advance — sells out fast.
+- Bandera Rodeo: FRIDAY nights each summer — Ridin On Faith Summer Rodeo Series at Mansfield Park Arena, typically late May through July. Off-season now; returns next summer. Real cowboys, authentic Texas rodeo, 20 min from us. banderacowboycapital.com for details.
+- Lost Maples Fall Color: Peak late October through mid-November each year. Reserve state park day passes well in advance — sells out fast.
 - Fredericksburg Oktoberfest: annually the first weekend in October on Main Street.
-- Bandera Market Days: 1st Saturday of each month at the Bandera County Courthouse, 9 AM — local vendors, handmade goods, treats (next: Dec 5, 2026 and Jan 2, 2027).
-- Christmas in Comfort / Comfort holiday events: December
-- Bandera Honors Veterans: Sat Nov 14, 2026 — displays 9:30 AM, patriotic program 10:30 AM, Main Street parade at noon, free BBQ for veterans and spouses at the courthouse 1 PM.
-- Christmas Lights by Carriage Ride (Bandera): Fri Nov 27, 2026, 6-9 PM, from Trail Boss Steak & Grill (830-328-5022).
-- Country Christmas in the Park (Bandera City Park): Sun Nov 29, 2026, 4:30-6:30 PM — tree lighting, reindeer, crafts, food vendors, hot cocoa, live music.
-- Bandera Shoppers Jubilee Weekend: Dec 11-12, 2026 — Western scavenger hunt Fri-Sat, Christmas Market at the courthouse Sat 11 AM-7 PM, lighted Night Christmas Parade Sat 6:30 PM downtown.
-- Light Up Bandera holiday lights business challenge: lights on starting Dec 11, 2026 around town.
-- Flying L Ranch wagon rides, campfires & s'mores: select evenings this fall (call 830-796-7745).
+- Bandera Market Days: 1st Saturday of the month in season at the Bandera County Courthouse, 9 AM-4 PM — local vendors, handmade goods, treats. No January or February 2027 markets are on the organizer's calendar; next dates: Mar 6, Apr 3, May 1, Jun 5, 2027.
+- First Friday Sip & Shop (Bandera): first Friday of the month, 4-8 PM, downtown shops on 11th Street (next: Feb 5 and Mar 5, 2027).
+- Country Christmas in the Park holiday lights (Bandera City Park): final nights through Sun Jan 3, 2027, free, weather permitting.
+- 3rd Saturday Farm & Artisan Market at Sheepwalk Ranch (5305 Hwy 173 N, Bandera): 3rd Saturdays (next: Jan 16, Feb 20, Mar 20, 2027). Hours vary by month, so confirm before going.
+- Christmas in Comfort / Comfort holiday events: December.
+- Bandera County Junior Livestock Show: Jan 7-9, 2027 at Mansfield Park Showbarn. Benefit taco sale Thu Jan 7, 7 AM, courthouse lawn.
+- Free Family Trail Day: Fri Jan 8, 2027, 2:30-5:30 PM at Hill Country State Natural Area (Bandera), followed by the Bandera Endurance Trail Race Jan 9-10 (100K Sat, 50K and 25K Sun).
+- Chili Cook-Off & live music at Wildhorse Saloon (Bandera): Sat Jan 16, 2027.
+- TNR Fundraiser & Stray Dog Adoption Day: Sat Jan 9, 2027 at Paniolo Winery (Bandera) — meet adoptable dogs, supports Bandera's TNR program.
+- River Road Run (Comfort): Sat Jan 9, 2027 at Comfort Park — half marathon, 10-miler, 10K, 5K.
+- Cowboy Mardi Gras (Bandera): Jan 28-30, 2027 at 11th Street Cowboy Bar — 3 days, 9 bands, from 5 PM daily. Sat Jan 30: Gumbo Cookoff 11 AM on 11th Street, Main Street parade at 12 noon, and the 4 B's Mardi Gras Rodeo at Mansfield Park Arena (gates 3 PM, rodeo 4:30 PM; $15 adults, $10 ages 6-17, 5 and under free). The Longhorn (1307 Main St) has free no-cover live music Jan 28-31.
+- Murder Mystery Dinner: Sat Feb 6, 2027, 6 PM at Bandera Middle School, $30, family-friendly. Tickets 830-796-1860.
+- Black & Red Ball (benefits Silver Sage): Sat Feb 13, 2027 at The Farm Country Club, Bandera.
+- Does & Diamonds Weekend: Feb 26-27, 2027 at The Longhorn, Bandera — live music and wild game cook-off benefiting local youth. ddBandera.org.
+- Texas Wool Week (Bandera): Mar 1-7, 2027 at The Sheepwalk Ranch.
+- Bluebonnet Shop Hop (quilt shops, including Gone Quiltin' in Bandera): Mar 10-20, 2027.
+- Thunder in the Hill Country Bike Rally: Mar 18-21, 2027 at Mansfield Park, Bandera — live music, bike show, poker run, vendors.
+- Sat Mar 20, 2027 in Bandera County: Bandera Wranglers Ham Rodeo at Twin Elm Guest Ranch (gates 10 AM, starts noon); Heart of the Hills Stampede veterans' benefit ride at 11th Street Cowboy Bar (10 AM-5 PM); Lake Medina Shores Spring Market Fair, 191 Lakeside Dr (10 AM-5:30 PM).
+- Bandera Music Festival at 11th Street Cowboy Bar: Sun Apr 18, 2027 (confirm date with the venue, 830-796-4849).
+- Bandera Memorial Weekend Stampede PRCA Rodeo: Fri-Sun May 28-30, 2027 at Mansfield Park Arena, gates 5:30 PM, grand entry 7 PM.
+- Flying L Ranch wagon rides, campfires & s'mores: select evenings, offered for Flying L lodging guests (call 830-796-7745).
 
 LIVE MUSIC VENUES NEARBY:
-- John T. Floore's Country Store (Helotes, ~30 min): legendary Texas honky-tonk where Willie Nelson got his start. Winter concert lineup below. Tickets at liveatfloores.com.
-- 11th Street Cowboy Bar (Bandera, ~20 min): "The Biggest Little Bar in Texas" — live country & western swing most Friday and Saturday nights at 8 PM. Steak Night every Wednesday: bring your own cut, grill it on their Texas-sized BBQ pit (includes baked potato, salad, roll) with live music. Coming up: David Adam Byrnes (Nov 14), West Texas Exiles (Nov 21), Kin Faux (Nov 28), Two Tons Of Steel (Dec 5), Michael Martin Murphey (Dec 12), Billy Mata (Dec 19), Junior Brown New Year's Eve (Dec 31), Cowboy Mardi Gras (Jan 28-30, 2027). Steak Night Wednesdays through Nov 25. Schedule at 11thstcowboybar.com.
-- The 4 Way Bar & Grill (Lakehills, ~15 min, near Medina Lake): live music on weekends (check 4waybarandgrill.com or their Facebook page for the current lineup), Texas Hold 'Em and pool tournaments during the week. Family-friendly bar & grill. 4waybarandgrill.com.
+- John T. Floore's Country Store (Helotes, ~30 min): legendary Texas honky-tonk where Willie Nelson got his start. Free Dine and Dance (all ages) and Reese Bros BBQ lunch most Sundays (next: Jan 17, Jan 24, Feb 7, 14, 21, 28). Concert lineup below. Tickets at liveatfloores.com.
+- 11th Street Cowboy Bar (Bandera, ~20 min): "The Biggest Little Bar in Texas" — live country & western swing most Friday and Saturday nights at 8 PM, plus Steak Night Wednesdays in season (bring your own cut, grill it on their Texas-sized pit). Coming up: Toman Bros 45th Anniversary Celebration (Sat Jan 2, 2027, doors 6 PM, show 8 PM), Cowboy Mardi Gras (Jan 28-30, 2027). Schedule at 11thstreetcowboybar.com.
+- The 4 Way Bar & Grill (Lakehills, ~15 min, near Medina Lake): live music on weekends (check their Facebook page for the current lineup), Texas Hold 'Em and pool tournaments during the week. Family-friendly bar & grill. 4waybarandgrill.com.
 - Kickback Korner (402 Main St, Bandera, ~20 min): live music Tuesdays 7 PM, Fridays 9 PM, Saturdays 2-5 PM and 9 PM, Sunday Funday 5-9 PM, karaoke Thursdays 7 PM. They post each week's lineup on their Facebook page.
+- Arkey Blue's Silver Dollar (308 Main St, Bandera, ~20 min): classic downtown honky-tonk with live country music, afternoon jam sessions, and Arkey Blue & The Blue Cowboys on Saturday nights. 830-796-8826.
+- Wildhorse Saloon (134 Riverbend Rd, Bandera): open mic Tuesdays, karaoke Thursdays, live music and dancing on weekends. 830-328-5064.
+- The full, up-to-date Bandera events calendar from the Bandera Visitor Center is at banderacowboycapital.com/events, or call 830-796-3045.
 
 MUSEUMS & FAMILY ATTRACTIONS IN BANDERA:
-- Bandera Natural History & Art Museum: life-size dinosaurs, wildlife dioramas, Ice Age animals on outdoor trails. Open Wed-Sat 10 AM-5 PM, Sun noon-5 PM, closed Mon-Tue. Art Appreciation & Creation programs Nov 14 (10 AM-noon) and Nov 19. banderanhm.org.
-- Frontier Times Museum: authentic Old West history museum. Cowboy Jamboree with live music and storytelling on the 4th Sunday of every month, 1-4 PM, free (next: Nov 22 and Dec 27, 2026). Dressed Flea Market & Print Sale Nov 18-20, 10 AM-3 PM. Book signing for The Wretched and Undone Thu Nov 19, 5:30-7:30 PM. Spring Break Family Fun Mar 8-19, 2027. Native American Heritage Day Sat Nov 28, 11 AM-2 PM (frybread, beadwork, atlatl throwing). Bizarre Bazaar makers' market Sat Dec 12, 11 AM-7 PM, same day as the Bandera Shoppers Jubilee. frontiertimesmuseum.org.
-- Cowboys on Main: every Saturday at Western Trail Heritage Park in Bandera — FREE. Chuckwagon storytelling, Longhorn photo ops, horse-drawn wagon tours.
+- Bandera Natural History & Art Museum: life-size dinosaurs, wildlife dioramas, Ice Age animals on outdoor trails. Open Wed-Sun 10 AM-5 PM, closed Mon-Tue. Spring Break activities Mar 8-20, 2027. 830-328-5090, banderanhm.org.
+- Frontier Times Museum: authentic Old West history museum. Cowboy Jamboree with live music and storytelling on the 4th Sunday of every month, 1-4 PM, free (next: Jan 24 and Feb 28, 2027). Book signing with Richard Butler Thu Jan 21, 5:30-7:30 PM. Spring Break Family Fun Mar 8-19, 2027, 11 AM-2 PM daily (wagon rides, animals, crafts). frontiertimesmuseum.org.
+- Cowboys on Main: every Saturday at Western Trail Heritage Park in Bandera — FREE. Chuckwagon storytelling, Longhorn photo ops, horse-drawn wagon tours. Gunfighter shows at 10 AM and noon.
 
 ANNUAL AREA EVENTS (Bandera & Boerne):
-- Boerne Market Days: 2nd full weekend of every month on Main Plaza — handmade goods, local food, art (next: Nov 14-15 and Dec 12-13, 2026).
+- Boerne Market Days: 2nd full weekend of every month on Main Plaza — handmade goods, local food, art (next: Jan 9-10, Feb 13-14 and Mar 13-14, 2027).
+- Boerne Chocolate Walk: each February around Valentine's Day, downtown Main Street shops — advance tickets required. 2027 dates not confirmed yet; check ci.boerne.tx.us.
 - Boerne Abendkonzerte: free summer evening concerts at Main Plaza (Boerne Parks & Rec).
 - Berges Fest (Boerne): annual 3-day German heritage festival on Father's Day weekend each June, with parade on Main Street, free admission.
-- Flying L Ranch (Bandera): evening wagon rides, campfires and s'mores under the stars — check banderacowboycapital.com for dates.
 - Bandera Round-Up Longhorn Cattle Drive & Parade: every Labor Day weekend — longhorns down Main Street.
 - Kendall County Fair (Boerne): Labor Day weekend — carnival, livestock show, rodeo.
 - Bandera County Fair: held each October — livestock shows, carnival rides, local food vendors.
 - Hill Country Mile Rod Run (Boerne): held each early October — Friday night Main Street cruise, Saturday show-and-shine downtown, live music, craft beer.
-- Dickens on Main (Boerne): Thanksgiving weekend (Nov 27-28, 2026) — holiday wonderland with snow flurries, street performers, Santa.
-- Cowboy Mardi Gras (Bandera): every February — Cajun-meets-cowboy parade, music, dancing.
+- Dickens on Main (Boerne): every Thanksgiving weekend — holiday wonderland with snow flurries, street performers, Santa.
+- Cowboy Mardi Gras (Bandera): every late January/February — Cajun-meets-cowboy parade, music, dancing.
 
-UPCOMING CONCERTS AT FLOORE'S COUNTRY STORE (Winter 2026-27):
-- Nov 12: Corey Kent
-- Nov 13: Kyle Gates
-- Nov 14: Tanner Usrey
-- Nov 20-21: Braxton Keith — Real Damn Deal Tour, two nights
-- Nov 27: The Texases Thanksgiving Dance
-- Nov 28: Austin Meade
-- Dec 2: Koe Wetzel and Parker McCollum (SOLD OUT)
-- Dec 5: Shane Smith and the Saints
-- Dec 10: Redferrin
-- Dec 11: Kaitlin Butts
-- Dec 18: Henry Merchant
-- Dec 19: Kolby Cooper
+CAVE EVENTS:
+- Cave Without a Name underground concerts (Boerne), 7 PM: Of Strings & Silence (Jan 16), Valentine's evening with Slaid Cleaves (Feb 13), Spring Equinox with Rudi & the Rudiments (Mar 20), Serenata a las Madres (May 1). Tickets at cavewithoutaname.com.
+
+SAN ANTONIO EVENTS (~45 min):
+- DreamWeek: Jan 15-31, 2027, citywide. MLK March: Mon Jan 18.
+- Monster Jam at the Alamodome: Jan 23-24, 2027.
+- Western Heritage Parade & Cattle Drive: Sat Feb 6, 2027, downtown on Houston Street.
+- River Walk Mardi Gras Artisan Show: Feb 5-7, 2027, free.
+- San Antonio Stock Show & Rodeo: Feb 11-28, 2027, Frost Bank Center — rodeo, concerts, carnival, livestock shows. sarodeo.com.
+- San Antonio Coffee Festival: Sat Feb 13, 2027 at Hemisfair.
+- Fiesta San Antonio: Apr 15-25, 2027.
+
+UPCOMING CONCERTS AT FLOORE'S COUNTRY STORE (Winter-Spring 2027):
 - Jan 15: Trey Gonzalez
-- Jan 16: Jason Boland & the Stragglers
+- Jan 16: Jason Boland & the Stragglers with Hayden Haddock
 - Jan 22: The Wilder Blue
+- Jan 23: Kin Faux
+- Jan 30: Shinyribs
+- Feb 5: Mario Flores
+- Feb 6: Dylan Wheeler
+- Feb 13: Tyce Delk
 - Feb 19: Giovannie and the Hired Guns
-- Apr 10: Warren Zeiders
+- Feb 20: Max Stalling
+- Feb 26: Bottomland
+- Feb 27: David Lewis
+- Mar 6: Blackberry Smoke
+- Mar 25: Marcus King Band
+- Apr 10: Warren Zeiders with Lakeview
 - May 1: Vincent Mason
 - May 27-28: Gavin Adcock, two nights
-(Events last refreshed November 12, 2026)
+(Events last refreshed January 1, 2027)
 === END EVENTS ===
 
 RULES:
